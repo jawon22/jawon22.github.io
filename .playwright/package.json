@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-playwright",
+  "private": true,
+  "scripts": {
+    "verify": "node verify.cjs"
+  },
+  "dependencies": {
+    "playwright": "*"
+  }
+}

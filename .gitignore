@@ -1,0 +1,4 @@
+.claude/
+.playwright-mcp/
+.playwright/screenshots/
+node_modules/
